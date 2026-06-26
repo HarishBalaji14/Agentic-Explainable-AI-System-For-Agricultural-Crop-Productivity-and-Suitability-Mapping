@@ -1,0 +1,2 @@
+# Agentic-Explainable-AI-System-For-Agricultural-Crop-Productivity-and-Suitability-Mapping
+A Streamlit-based Agentic XAI system for agriculture featuring a multi-agent workflow (phi-agent + Groq Llama + Gemini) that autonomously predicts crop production via RandomForest, maps district-wise suitability using a Keras model, and generates AI-driven explainability reports with interactive Folium visualizations.
